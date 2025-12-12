@@ -11,7 +11,7 @@ import SwiftUI
 struct GananceAssessmentApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeScreen()
         }
     }
 }

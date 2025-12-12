@@ -1,0 +1,30 @@
+{
+  "configurations" : [
+    {
+      "id" : "D859D650-B947-4E8A-8FFC-CA78169B7FF2",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:GananceAssessment.xcodeproj",
+      "identifier" : "14FED3C02EEBD715007536E0",
+      "name" : "GananceAssessment"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:GananceAssessment.xcodeproj",
+        "identifier" : "14FED3EC2EEC6C02007536E0",
+        "name" : "GananceAssessmentTests"
+      }
+    }
+  ],
+  "version" : 1
+}
