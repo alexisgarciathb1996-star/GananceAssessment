@@ -43,7 +43,7 @@ struct HomeScreen: View {
             Text("Simulated Device Sync")
                 .font(.title2.bold())
             
-            Text("Connect to a simulated wearable and sync health data.")
+            Text("Connect to a simulated wearable and sync health data on real time.")
                 .font(.subheadline)
                 .foregroundColor(.secondary)
                 .multilineTextAlignment(.center)
