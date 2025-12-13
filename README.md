@@ -87,6 +87,8 @@ The project includes lightweight unit tests covering:
 
 Tests are intentionally simple and focused on logic rather than UI.
 
+- A lightweight GitHub Actions workflow is included to automatically run unit tests on pull requests and pushes.
+
 ---
 
 ## 🚀 Running the Project
